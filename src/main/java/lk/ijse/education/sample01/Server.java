@@ -5,7 +5,7 @@ import java.net.*;
 import java.util.*;
 
 public class Server {
-    private static final int PORT = 5000;
+    private static final int PORT = 5001;
     private static Set<PrintWriter> clientWriters = new HashSet<>();
 
     public static void main(String[] args) {
