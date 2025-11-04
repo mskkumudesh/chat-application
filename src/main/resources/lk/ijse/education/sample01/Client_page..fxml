@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="lk.ijse.education.sample01.controller.ClientController"
+      spacing="10" padding="Insets(10)">
+
+
+    <HBox spacing="10">
+        <TextField fx:id="usernameField" promptText="Enter username" HBox.hgrow="ALWAYS"/>
+        <Button fx:id="connectBtn" text="Connect" onAction="#connectToServer"/>
+    </HBox>
+
+
+    <TextArea fx:id="chatArea" prefHeight="300" editable="false" wrapText="true"/>
+
+
+    <HBox spacing="10">
+        <TextField fx:id="messageField" promptText="Type your message..." HBox.hgrow="ALWAYS"/>
+        <Button fx:id="sendBtn" text="Send" onAction="#sendMessage" disable="true"/>
+    </HBox>
+
+</VBox>
